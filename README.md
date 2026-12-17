@@ -3,3 +3,4 @@
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=sharp&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
+My Modrinth account: https://modrinth.com/user/Andbix
